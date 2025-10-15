@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Luxurious and modern hotel lobby with comfortable seating",
+      "imageUrl": "https://picsum.photos/seed/hero/1600/600",
+      "imageHint": "hotel lobby"
+    },
+    {
+      "id": "room-1",
+      "description": "Modern hotel room with a large bed and city view",
+      "imageUrl": "https://picsum.photos/seed/r1/600/400",
+      "imageHint": "hotel room"
+    },
+    {
+      "id": "room-2",
+      "description": "Cozy hotel room with a single bed and a window",
+      "imageUrl": "https://picsum.photos/seed/r2/600/400",
+      "imageHint": "room view"
+    },
+    {
+      "id": "room-3",
+      "description": "Luxury hotel suite with a spacious seating area",
+      "imageUrl": "https://picsum.photos/seed/r3/600/400",
+      "imageHint": "luxury suite"
+    },
+    {
+      "id": "room-4",
+      "description": "Bright family room with two beds and garden access",
+      "imageUrl": "https://picsum.photos/seed/r4/600/400",
+      "imageHint": "family room"
+    }
+  ]
 }
